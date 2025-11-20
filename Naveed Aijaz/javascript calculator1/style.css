@@ -1,0 +1,42 @@
+*{
+
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+
+body{
+
+background-color:#D2EDFF ;
+
+
+}
+
+
+header{
+display: flex;
+justify-content: center;
+align-items: center;
+color: white;
+background-color: #043E7D;
+padding: 1%;
+margin: 1% 1%;
+
+}
+
+.home {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #043E7D;
+    color: white;
+    padding: 1% 1%;
+    margin: 1% 1%;
+     width: 4%;
+     flex-direction: row;
+     text-align: center;
+    }
+
+  
